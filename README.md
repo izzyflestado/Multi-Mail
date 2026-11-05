@@ -62,6 +62,10 @@ Load the generated `dist/` folder as unpacked (see above). Popup changes hot-rel
 3. Check the accounts you want auto-opened
 4. Visit `gmail.com` — selected accounts open automatically in new tabs
 
+## To do:
+
+1. [ ] Add file 
+
 ## Tech stack
 
 - Manifest V3
